@@ -1,0 +1,7 @@
+pandas
+vnstock
+pyspark==3.5.7
+ipython
+keras
+tensorflow
+scikit-learn
